@@ -1,2 +1,7 @@
-# Customer-Shopping-Behavior-Analysis
-End-to-end Data Analytics project analyzing customer shopping behavior using Python (Pandas), SQL, and Power BI. Includes data cleaning, business analysis, identifying purchasing trends and customer insights, and developing an interactive dashboard to support data-driven business decisions.
+An end-to-end Data Analytics project focused on analyzing customer shopping behavior to uncover meaningful business insights and support data-driven decision-making.
+
+The project involves extracting customer shopping data from CSV files, cleaning and preprocessing it using Python (Pandas), and loading the transformed data into SQL for in-depth analysis. SQL queries are used to identify key business trends, customer purchasing patterns, product preferences, and the impact of discounts on sales.
+
+Finally, the insights are presented through a professional and interactive Power BI dashboard, designed to help business stakeholders monitor key performance indicators (KPIs), understand customer behavior, and make informed business decisions.
+
+**Tools & Technologies:** Python (Pandas) | SQL | Power BI | CSV
