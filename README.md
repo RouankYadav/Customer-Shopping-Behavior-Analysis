@@ -5,3 +5,4 @@ The project involves extracting customer shopping data from CSV files, cleaning 
 Finally, the insights are presented through a professional and interactive Power BI dashboard, designed to help business stakeholders monitor key performance indicators (KPIs), understand customer behavior, and make informed business decisions.
 
 **Tools & Technologies:** Python (Pandas) | SQL | Power BI | CSV
+<img width="577" height="331" alt="image" src="https://github.com/user-attachments/assets/4a8bcca8-10b2-4ec9-a4a0-e291d7914351" />
